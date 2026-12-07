@@ -13,52 +13,77 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Arial,sans-serif;background:#f6f9f6;color:#202820;line-height:1.6}
+
 header{background:white;padding:16px 6%;border-bottom:1px solid #e8eee9;position:sticky;top:0;z-index:10}
 .nav{max-width:1000px;margin:auto;display:flex;align-items:center;gap:12px}
-.brand-icon{width:43px;height:43px;background:#e4f5e9;border-radius:13px;display:grid;place-items:center;font-size:23px}
+.brand-icon{width:43px;height:43px;background:#e4f5e9;border-radius:13px;overflow:hidden;flex-shrink:0}
+.brand-icon img{width:100%;height:100%;object-fit:contain;padding:3px}
 .brand-name{font-size:20px;font-weight:bold;color:#16834b}
+
 main{max-width:950px;margin:auto;padding:30px 16px 55px}
 .app-header,.section{background:white;border:1px solid #edf0ed;border-radius:20px;padding:25px;margin-bottom:18px}
+
 .app-top{display:flex;align-items:center;gap:18px}
-.app-logo{width:90px;height:90px;background:#e4f5e9;border-radius:22px;display:grid;place-items:center;font-size:45px;flex-shrink:0}
+.app-logo{width:90px;height:90px;background:#e4f5e9;border-radius:22px;overflow:hidden;flex-shrink:0}
+.app-logo img{width:100%;height:100%;object-fit:contain;padding:5px}
+
 h1{font-size:29px}
 .developer{color:#16834b;font-weight:bold;font-size:14px}
 .category{color:#777;font-size:13px}
+
 .stats{display:flex;justify-content:space-around;margin:25px 0;padding:17px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
 .stat{text-align:center;flex:1;border-right:1px solid #eee}
 .stat:last-child{border:0}
 .stat strong{display:block;font-size:17px}
 .stat span{font-size:12px;color:#777}
+
 .download{display:block;background:#16834b;color:white;text-align:center;padding:15px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:17px}
 .download:hover{background:#10683b}
 .note{text-align:center;color:#888;font-size:12px;margin-top:9px}
+
 h2{font-size:21px;margin-bottom:15px}
 .description{color:#69736c;font-size:15px}
-.screenshots{display:flex;gap:13px;overflow-x:auto;padding:5px 0 12px}
-.shot{min-width:185px;height:290px;border-radius:17px;background:linear-gradient(145deg,#e4f5e9,#d8e9df);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:15px;color:#16834b}
-.shot-icon{font-size:47px;margin-bottom:15px}
-.shot small{color:#62766a;margin-top:7px}
+
+/* DEMO SCREENSHOTS */
+.screenshots{display:flex;gap:18px;overflow-x:auto;padding:12px 3px 18px;scroll-snap-type:x mandatory}
+.demo-phone{min-width:205px;height:360px;background:#fff;border:7px solid #202820;border-radius:28px;overflow:hidden;box-shadow:0 5px 16px #00000018;scroll-snap-align:start;display:flex;flex-direction:column}
+.demo-top{background:#16834b;color:white;padding:13px 12px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}
+.demo-content{padding:13px;flex:1;overflow:hidden}
+.demo-user{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid #edf0ed;font-size:12px}
+.demo-avatar{width:34px;height:34px;border-radius:50%;background:#dff3e5;display:grid;place-items:center;font-size:17px;flex-shrink:0}
+.demo-message{background:#e8f6ec;padding:10px;border-radius:13px;font-size:12px;margin:12px 0;max-width:85%}
+.demo-message.right{margin-left:auto;background:#16834b;color:white}
+.demo-story{display:inline-flex;width:43px;height:43px;border:3px solid #16834b;border-radius:50%;align-items:center;justify-content:center;margin:4px;background:#e4f5e9}
+.demo-card{background:#f2f8f3;padding:10px;border-radius:12px;margin:9px 0;font-size:12px}
+.demo-title{font-weight:bold;font-size:14px;margin-bottom:10px;color:#16834b}
+.demo-nav{display:flex;justify-content:space-around;padding:10px 3px;border-top:1px solid #eee;font-size:15px}
+
 .features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .feature{background:#f4faf5;padding:16px;border-radius:14px}
 .feature-icon{font-size:26px;margin-bottom:7px}
 .feature strong{display:block;font-size:15px}
 .feature p{font-size:12px;color:#778078;margin-top:4px}
+
 .steps{display:grid;gap:18px}
 .step{display:flex;gap:13px;align-items:flex-start}
 .number{background:#e3f4e8;color:#16834b;width:35px;height:35px;border-radius:50%;display:grid;place-items:center;font-weight:bold;flex-shrink:0}
 .step p{font-size:14px;color:#778078}
+
 .info-row{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-bottom:1px solid #eee}
 .info-row:last-child{border:0}
 .info-row span{color:#777}
 .info-row strong{text-align:right}
+
 details{padding:14px 0;border-bottom:1px solid #eee}
 summary{cursor:pointer;font-weight:bold}
 details p{color:#777;font-size:14px;padding-top:9px}
+
 footer{text-align:center;padding:25px;color:#89958e;font-size:12px}
+
 @media(max-width:550px){
 main{padding:18px 12px 40px}
 .app-header,.section{padding:19px 16px}
-.app-logo{width:76px;height:76px;font-size:38px}
+.app-logo{width:76px;height:76px}
 h1{font-size:24px}
 .features{grid-template-columns:1fr 1fr}
 }
@@ -69,7 +94,9 @@ h1{font-size:24px}
 
 <header>
 <div class="nav">
-<div class="brand-icon">💬</div>
+<div class="brand-icon">
+<img src="file_00000000954c8211b85285120a5d0f65.png" alt="T4-TASIN Logo">
+</div>
 <div class="brand-name">T4-TASIN</div>
 </div>
 </header>
@@ -78,7 +105,9 @@ h1{font-size:24px}
 
 <section class="app-header">
 <div class="app-top">
-<div class="app-logo">💬</div>
+<div class="app-logo">
+<img src="file_00000000954c8211b85285120a5d0f65.png" alt="T4-TASIN App Logo">
+</div>
 <div>
 <h1>T4-TASIN</h1>
 <div class="developer">T4-TASIN</div>
@@ -106,63 +135,105 @@ exchange messages, share photos and enjoy stories.
 </p>
 </section>
 
+<!-- APP DEMO SCREENS -->
 <section class="section">
 <h2>App Screenshots</h2>
+
 <div class="screenshots">
-<div class="shot"><div class="shot-icon">💬</div><strong>Chat</strong><small>Connect and message friends</small></div>
-<div class="shot"><div class="shot-icon">📸</div><strong>Photo Sharing</strong><small>Share photos with friends</small></div>
-<div class="shot"><div class="shot-icon">⭕</div><strong>Stories</strong><small>Share your daily moments</small></div>
-<div class="shot"><div class="shot-icon">👤</div><strong>Profile</strong><small>Your personal profile</small></div>
-<div class="shot"><div class="shot-icon">🌙</div><strong>Dark Mode</strong><small>Choose your theme</small></div>
+
+<!-- CHAT -->
+<div class="demo-phone">
+<div class="demo-top">T4-TASIN <span>💬</span></div>
+<div class="demo-content">
+<div class="demo-title">Messages</div>
+<div class="demo-user"><div class="demo-avatar">👤</div><div><b>Friend One</b><br>Hey! How are you?</div></div>
+<div class="demo-user"><div class="demo-avatar">👩</div><div><b>Friend Two</b><br>Hello there!</div></div>
+<div class="demo-user"><div class="demo-avatar">🧑</div><div><b>Friend Three</b><br>See you soon.</div></div>
+<div class="demo-message">Hi! How are you?</div>
+<div class="demo-message right">I'm fine!</div>
 </div>
-<p class="note">Illustrative previews. Actual app screenshots can be added here.</p>
+<div class="demo-nav">💬　⭕　🔍　👤</div>
+</div>
+
+<!-- STORIES -->
+<div class="demo-phone">
+<div class="demo-top">Stories <span>＋</span></div>
+<div class="demo-content">
+<div class="demo-title">Recent Stories</div>
+<div class="demo-story">👤</div>
+<div class="demo-story">👩</div>
+<div class="demo-story">🧑</div>
+<div class="demo-story">🌸</div>
+<div class="demo-card"><b>Your Story</b><br><br>Share your daily moments with friends.</div>
+<div class="demo-card">📷 Add a photo story</div>
+<div class="demo-card">✍️ Share a text story</div>
+<div class="demo-card">🎥 Share a video story</div>
+</div>
+<div class="demo-nav">💬　⭕　🔍　👤</div>
+</div>
+
+<!-- PROFILE -->
+<div class="demo-phone">
+<div class="demo-top">My Profile <span>⚙️</span></div>
+<div class="demo-content" style="text-align:center;padding-top:28px">
+<div style="font-size:65px">👤</div>
+<h3>T4-TASIN User</h3>
+<p style="color:#16834b;font-size:12px">● Online</p>
+<div class="demo-card">My Profile</div>
+<div class="demo-card">📸 My Photos</div>
+<div class="demo-card">⭕ My Stories</div>
+</div>
+<div class="demo-nav">💬　⭕　🔍　👤</div>
+</div>
+
+<!-- FRIENDS -->
+<div class="demo-phone">
+<div class="demo-top">Find Friends <span>🔍</span></div>
+<div class="demo-content">
+<div class="demo-title">Discover People</div>
+<div class="demo-card">🔍 Search friends...</div>
+<div class="demo-user"><div class="demo-avatar">👨</div><div><b>Friend One</b><br>Discover people</div></div>
+<div class="demo-user"><div class="demo-avatar">👩</div><div><b>Friend Two</b><br>Connect with friends</div></div>
+<div class="demo-user"><div class="demo-avatar">🧑</div><div><b>Friend Three</b><br>Say hello!</div></div>
+</div>
+<div class="demo-nav">💬　⭕　🔍　👤</div>
+</div>
+
+<!-- SETTINGS -->
+<div class="demo-phone">
+<div class="demo-top">Settings <span>⚙️</span></div>
+<div class="demo-content">
+<div class="demo-title">App Settings</div>
+<div class="demo-card">👤 Account Settings</div>
+<div class="demo-card">🔒 Password Reset</div>
+<div class="demo-card">🌙 Dark Mode</div>
+<div class="demo-card">🔔 Notifications</div>
+<div class="demo-card">ℹ️ About T4-TASIN</div>
+</div>
+<div class="demo-nav">💬　⭕　🔍　👤</div>
+</div>
+
+</div>
+<p class="note">Illustrative demo screens. Actual app interface may differ.</p>
 </section>
 
 <section class="section">
 <h2>Features</h2>
 <div class="features">
 
-<div class="feature">
-<div class="feature-icon">💬</div>
-<strong>Text Messaging</strong>
-<p>Chat with your friends.</p>
-</div>
+<div class="feature"><div class="feature-icon">💬</div><strong>Text Messaging</strong><p>Chat with your friends.</p></div>
 
-<div class="feature">
-<div class="feature-icon">📷</div>
-<strong>Photo Sharing</strong>
-<p>Share images with friends.</p>
-</div>
+<div class="feature"><div class="feature-icon">📷</div><strong>Photo Sharing</strong><p>Share images with friends.</p></div>
 
-<div class="feature">
-<div class="feature-icon">⭕</div>
-<strong>24-Hour Stories</strong>
-<p>Share photo, text and video stories that automatically expire after 24 hours.</p>
-</div>
+<div class="feature"><div class="feature-icon">⭕</div><strong>24-Hour Stories</strong><p>Share photo, text and video stories that automatically expire after 24 hours.</p></div>
 
-<div class="feature">
-<div class="feature-icon">👤</div>
-<strong>User Profiles</strong>
-<p>Personal profile pages.</p>
-</div>
+<div class="feature"><div class="feature-icon">👤</div><strong>User Profiles</strong><p>Personal profile pages.</p></div>
 
-<div class="feature">
-<div class="feature-icon">🟢</div>
-<strong>Online Status</strong>
-<p>See online availability.</p>
-</div>
+<div class="feature"><div class="feature-icon">🟢</div><strong>Online Status</strong><p>See online availability.</p></div>
 
-<div class="feature">
-<div class="feature-icon">🔍</div>
-<strong>Find Friends</strong>
-<p>Discover other users.</p>
-</div>
+<div class="feature"><div class="feature-icon">🔍</div><strong>Find Friends</strong><p>Discover other users.</p></div>
 
-<div class="feature">
-<div class="feature-icon">🎨</div>
-<strong>Light & Dark Theme</strong>
-<p>Choose your preferred appearance.</p>
-</div>
+<div class="feature"><div class="feature-icon">🎨</div><strong>Light & Dark Theme</strong><p>Choose your preferred appearance.</p></div>
 
 </div>
 </section>
@@ -171,30 +242,15 @@ exchange messages, share photos and enjoy stories.
 <h2>How to Install & Login</h2>
 <div class="steps">
 
-<div class="step">
-<div class="number">1</div>
-<div><strong>Download APK</strong><p>Tap the Download APK button above.</p></div>
-</div>
+<div class="step"><div class="number">1</div><div><strong>Download APK</strong><p>Tap the Download APK button above.</p></div></div>
 
-<div class="step">
-<div class="number">2</div>
-<div><strong>Install Application</strong><p>Open the downloaded APK and follow Android's installation instructions.</p></div>
-</div>
+<div class="step"><div class="number">2</div><div><strong>Install Application</strong><p>Open the downloaded APK and follow Android's installation instructions.</p></div></div>
 
-<div class="step">
-<div class="number">3</div>
-<div><strong>Create Account</strong><p>New users can tap Sign Up and register using their email and password.</p></div>
-</div>
+<div class="step"><div class="number">3</div><div><strong>Create Account</strong><p>New users can tap Sign Up and register using their email and password.</p></div></div>
 
-<div class="step">
-<div class="number">4</div>
-<div><strong>Login</strong><p>Enter your registered email address and password, then tap Login.</p></div>
-</div>
+<div class="step"><div class="number">4</div><div><strong>Login</strong><p>Enter your registered email address and password, then tap Login.</p></div></div>
 
-<div class="step">
-<div class="number">5</div>
-<div><strong>Start Connecting</strong><p>Enjoy T4-TASIN and connect with friends!</p></div>
-</div>
+<div class="step"><div class="number">5</div><div><strong>Start Connecting</strong><p>Enjoy T4-TASIN and connect with friends!</p></div></div>
 
 </div>
 </section>
