@@ -1,93 +1,224 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="2VsfMD1X05Am1Dk_G4KgndNyf50zHjSb_kf0i0hSl74">
-<title>Nivox | Official Android App</title>
-<meta name="description" content="Download Nivox for Android. Chat with friends, share photos and enjoy 24-hour stories.">
-<meta name="theme-color" content="#5146d8">
-<style>
-:root{--blue:#4263eb;--purple:#7653e8;--ink:#171a2b;--muted:#687087;--line:#e8e9f5;--soft:#f5f5ff;--white:#fff}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;background:#f7f8ff;color:var(--ink);line-height:1.6}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:13px 5%}
-.nav{max-width:1050px;margin:auto;display:flex;align-items:center;gap:12px}
-.brand-mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;color:#fff;font-size:25px;font-weight:900;box-shadow:0 5px 14px #6255df40}
-.brand-name{font-size:21px;font-weight:800;letter-spacing:.3px;background:linear-gradient(100deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
-main{max-width:1000px;margin:auto;padding:28px 16px 55px}
-.panel{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:25px;margin-bottom:18px;box-shadow:0 8px 28px #26306b08}
-.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#eef2ff 0%,#f5efff 100%)}
-.hero:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:linear-gradient(135deg,#4263eb25,#9658e825);right:-75px;top:-100px}
-.app-top{position:relative;z-index:1;display:flex;align-items:center;gap:18px}
-.app-logo{width:88px;height:88px;border-radius:25px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;color:white;font-size:55px;font-weight:900;box-shadow:0 10px 25px #5b55d83b;flex-shrink:0}
-h1{font-size:30px;line-height:1.2}.developer{color:var(--purple);font-weight:bold;font-size:14px}.category{color:var(--muted);font-size:13px}
-.stats{display:flex;justify-content:space-around;margin:24px 0;padding:16px 0;border-top:1px solid #dfe2f4;border-bottom:1px solid #dfe2f4}.stat{text-align:center;flex:1;border-right:1px solid #dfe2f4}.stat:last-child{border:0}.stat strong{display:block;font-size:17px}.stat span{font-size:12px;color:var(--muted)}
-.download{display:block;background:linear-gradient(100deg,var(--blue),var(--purple));color:white;text-align:center;padding:15px;border-radius:15px;text-decoration:none;font-weight:bold;font-size:17px;box-shadow:0 8px 18px #6255df30;transition:transform .2s,filter .2s}.download:hover{filter:brightness(1.06);transform:translateY(-2px)}
-.note{text-align:center;color:#858ba0;font-size:12px;margin-top:9px}
-h2{font-size:22px;margin-bottom:13px}.description{color:var(--muted);font-size:15px}
-/* REAL APP SCREENSHOTS */
-.screenshots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;align-items:start}
-.shot{display:block;text-decoration:none;color:var(--ink);min-width:0}.shot img{display:block;width:100%;height:auto;aspect-ratio:690/1535;object-fit:cover;border:5px solid #20243a;border-radius:22px;background:#eef0fa;box-shadow:0 8px 20px #18204a18;transition:transform .2s,box-shadow .2s}.shot:hover img{transform:translateY(-4px);box-shadow:0 12px 25px #18204a25}.shot span{display:block;text-align:center;font-size:13px;font-weight:bold;margin-top:9px}
-.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.feature{background:var(--soft);padding:16px;border:1px solid #ecebff;border-radius:16px}.feature-icon{font-size:25px;margin-bottom:6px}.feature strong{display:block;font-size:15px}.feature p{font-size:12px;color:var(--muted);margin-top:4px}
-.steps{display:grid;gap:17px}.step{display:flex;gap:13px;align-items:flex-start}.number{background:#eeefff;color:var(--blue);width:35px;height:35px;border-radius:12px;display:grid;place-items:center;font-weight:bold;flex-shrink:0}.step p{font-size:14px;color:var(--muted)}
-.info-row{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line)}.info-row:last-child{border:0}.info-row span{color:var(--muted)}.info-row strong{text-align:right}
-details{padding:14px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:bold}details p{color:var(--muted);font-size:14px;padding-top:9px}
-footer{text-align:center;padding:25px;color:#858ba0;font-size:12px}footer strong{color:var(--purple)}
-@media(max-width:720px){.screenshots{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.panel{padding:20px}}
-@media(max-width:420px){main{padding:18px 12px 40px}.panel{padding:18px 15px;border-radius:20px}.app-logo{width:75px;height:75px;font-size:47px}h1{font-size:25px}.features{grid-template-columns:1fr 1fr}.screenshots{gap:12px}.shot img{border-width:4px;border-radius:17px}}
-</style>
-</head>
-<body>
-<header><div class="nav"><div class="brand-mark" aria-label="Nivox logo">N</div><div class="brand-name">Nivox</div></div></header>
-<main>
-<section class="panel hero">
-  <div class="app-top"><div class="app-logo" aria-label="Nivox app icon">N</div><div><h1>Nivox</h1><div class="developer">By Nivox</div><div class="category">Social &amp; Communication</div></div></div>
-  <div class="stats"><div class="stat"><strong>Free</strong><span>Price</span></div><div class="stat"><strong>Android</strong><span>Platform</span></div><div class="stat"><strong>1.0.0</strong><span>Version</span></div></div>
-  <!-- Keep this APK filename the same as the existing file in your GitHub repository. -->
-  <a class="download" href="t4_tasin.apk" download>↓ Download APK</a>
-  <div class="note">Official Android Application</div>
-</section>
-<section class="panel"><h2>About Nivox</h2><p class="description">Connect, chat and share. Nivox is a social communication app designed to help you connect with friends, exchange messages, share photos and enjoy stories.</p></section>
-<section class="panel" id="screenshots"><h2>Real App Screenshots</h2><p class="description" style="margin-bottom:16px">Take a closer look at the Nivox app interface. Tap any screenshot to view it full size.</p>
-  <div class="screenshots">
-    <a class="shot" href="screenshots/chats-list.jpg" target="_blank" rel="noopener"><img src="screenshots/chats-list.jpg" alt="Nivox chats screen showing conversations" loading="lazy"><span>Chats</span></a>
-    <a class="shot" href="screenshots/stories.jpg" target="_blank" rel="noopener"><img src="screenshots/stories.jpg" alt="Nivox stories screen" loading="lazy"><span>Stories</span></a>
-    <a class="shot" href="screenshots/profile.jpg" target="_blank" rel="noopener"><img src="screenshots/profile.jpg" alt="Nivox profile screen" loading="lazy"><span>Profile</span></a>
-    <a class="shot" href="screenshots/chats.jpg" target="_blank" rel="noopener"><img src="screenshots/chats.jpg" alt="Nivox chats screen" loading="lazy"><span>Chat list</span></a>
-  </div>
-  <p class="note">Screenshots show the current app interface.</p>
-</section>
-<section class="panel"><h2>Features</h2><div class="features">
-  <div class="feature"><div class="feature-icon">💬</div><strong>Text Messaging</strong><p>Chat with your friends.</p></div>
-  <div class="feature"><div class="feature-icon">📷</div><strong>Photo Sharing</strong><p>Share images with friends.</p></div>
-  <div class="feature"><div class="feature-icon">⭕</div><strong>24-Hour Stories</strong><p>Share photo, text and video stories that expire after 24 hours.</p></div>
-  <div class="feature"><div class="feature-icon">👤</div><strong>User Profiles</strong><p>Personal profile pages.</p></div>
-  <div class="feature"><div class="feature-icon">🟢</div><strong>Online Status</strong><p>See online availability.</p></div>
-  <div class="feature"><div class="feature-icon">🔍</div><strong>Find Friends</strong><p>Discover other users.</p></div>
-  <div class="feature"><div class="feature-icon">🎨</div><strong>Light &amp; Dark Theme</strong><p>Choose your preferred appearance.</p></div>
-</div></section>
-<section class="panel"><h2>How to Install &amp; Login</h2><div class="steps">
-  <div class="step"><div class="number">1</div><div><strong>Download APK</strong><p>Tap the Download APK button above.</p></div></div>
-  <div class="step"><div class="number">2</div><div><strong>Install Application</strong><p>Open the downloaded APK and follow Android's installation instructions.</p></div></div>
-  <div class="step"><div class="number">3</div><div><strong>Create Account</strong><p>New users can tap Sign Up and register using their email and password.</p></div></div>
-  <div class="step"><div class="number">4</div><div><strong>Login</strong><p>Enter your registered email address and password, then tap Login.</p></div></div>
-  <div class="step"><div class="number">5</div><div><strong>Start Connecting</strong><p>Enjoy Nivox and connect with friends!</p></div></div>
-</div></section>
-<section class="panel"><h2>What's New</h2><p class="description">Welcome to Nivox! Explore messaging, photo sharing, stories and a social experience with friends.</p></section>
-<section class="panel"><h2>App Information</h2>
-  <div class="info-row"><span>App Name</span><strong>Nivox</strong></div><div class="info-row"><span>Version</span><strong>1.0.0</strong></div><div class="info-row"><span>Platform</span><strong>Android</strong></div><div class="info-row"><span>Format</span><strong>APK</strong></div><div class="info-row"><span>Price</span><strong>Free</strong></div><div class="info-row"><span>Developer</span><strong>Nivox</strong></div>
-</section>
-<section class="panel"><h2>Frequently Asked Questions</h2>
-  <details><summary>Is Nivox free?</summary><p>Yes, the Android APK is available to download for free.</p></details>
-  <details><summary>How do I create an account?</summary><p>Open the app, tap Sign Up and register using your email and password.</p></details>
-  <details><summary>How do I login?</summary><p>Use your registered email address and password.</p></details>
-  <details><summary>How long do Stories last?</summary><p>Stories automatically expire after 24 hours.</p></details>
-  <details><summary>What if I forget my password?</summary><p>Use the Forgot Password option in the app.</p></details>
-</section>
-<section class="panel"><h2>Ready to get started?</h2><p class="description">Download Nivox and start connecting today.</p><br><a class="download" href="t4_tasin.apk" download>↓ Download Nivox</a></section>
-</main>
-<footer><strong>Nivox</strong><br>Connect, Chat and Share.<br><br>© 2026 Nivox. All rights reserved.</footer>
-</body>
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<meta name="google-site-verification" content="2VsfMD1X05Am1Dk_G4KgndNyf50zHjSb_kf0i0hSl74">  <title>T4-TASIN | Official Android App</title>  
+<meta name="description" content="Download T4-TASIN Android app. Chat, share photos, enjoy 24-hour stories and connect with friends.">  
+<meta name="theme-color" content="#ffffff">  <style>  
+*{box-sizing:border-box;margin:0;padding:0}  
+body{font-family:Arial,sans-serif;background:#f6f9f6;color:#202820;line-height:1.6}  
+  
+header{background:white;padding:16px 6%;border-bottom:1px solid #e8eee9;position:sticky;top:0;z-index:10}  
+.nav{max-width:1000px;margin:auto;display:flex;align-items:center;gap:12px}  
+.brand-icon{width:43px;height:43px;background:#e4f5e9;border-radius:13px;overflow:hidden;flex-shrink:0}  
+.brand-icon img{width:100%;height:100%;object-fit:contain;padding:3px}  
+.brand-name{font-size:20px;font-weight:bold;color:#16834b}  
+  
+main{max-width:950px;margin:auto;padding:30px 16px 55px}  
+.app-header,.section{background:white;border:1px solid #edf0ed;border-radius:20px;padding:25px;margin-bottom:18px}  
+  
+.app-top{display:flex;align-items:center;gap:18px}  
+.app-logo{width:90px;height:90px;background:#e4f5e9;border-radius:22px;overflow:hidden;flex-shrink:0}  
+.app-logo img{width:100%;height:100%;object-fit:contain;padding:5px}  
+  
+h1{font-size:29px}  
+.developer{color:#16834b;font-weight:bold;font-size:14px}  
+.category{color:#777;font-size:13px}  
+  
+.stats{display:flex;justify-content:space-around;margin:25px 0;padding:17px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}  
+.stat{text-align:center;flex:1;border-right:1px solid #eee}  
+.stat:last-child{border:0}  
+.stat strong{display:block;font-size:17px}  
+.stat span{font-size:12px;color:#777}  
+  
+.download{display:block;background:#16834b;color:white;text-align:center;padding:15px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:17px}  
+.download:hover{background:#10683b}  
+.note{text-align:center;color:#888;font-size:12px;margin-top:9px}  
+  
+h2{font-size:21px;margin-bottom:15px}  
+.description{color:#69736c;font-size:15px}  
+  
+/* DEMO SCREENSHOTS */  
+.screenshots{display:flex;gap:18px;overflow-x:auto;padding:12px 3px 18px;scroll-snap-type:x mandatory}  
+.demo-phone{min-width:205px;height:360px;background:#fff;border:7px solid #202820;border-radius:28px;overflow:hidden;box-shadow:0 5px 16px #00000018;scroll-snap-align:start;display:flex;flex-direction:column}  
+.demo-top{background:#16834b;color:white;padding:13px 12px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}  
+.demo-content{padding:13px;flex:1;overflow:hidden}  
+.demo-user{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid #edf0ed;font-size:12px}  
+.demo-avatar{width:34px;height:34px;border-radius:50%;background:#dff3e5;display:grid;place-items:center;font-size:17px;flex-shrink:0}  
+.demo-message{background:#e8f6ec;padding:10px;border-radius:13px;font-size:12px;margin:12px 0;max-width:85%}  
+.demo-message.right{margin-left:auto;background:#16834b;color:white}  
+.demo-story{display:inline-flex;width:43px;height:43px;border:3px solid #16834b;border-radius:50%;align-items:center;justify-content:center;margin:4px;background:#e4f5e9}  
+.demo-card{background:#f2f8f3;padding:10px;border-radius:12px;margin:9px 0;font-size:12px}  
+.demo-title{font-weight:bold;font-size:14px;margin-bottom:10px;color:#16834b}  
+.demo-nav{display:flex;justify-content:space-around;padding:10px 3px;border-top:1px solid #eee;font-size:15px}  
+  
+.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}  
+.feature{background:#f4faf5;padding:16px;border-radius:14px}  
+.feature-icon{font-size:26px;margin-bottom:7px}  
+.feature strong{display:block;font-size:15px}  
+.feature p{font-size:12px;color:#778078;margin-top:4px}  
+  
+.steps{display:grid;gap:18px}  
+.step{display:flex;gap:13px;align-items:flex-start}  
+.number{background:#e3f4e8;color:#16834b;width:35px;height:35px;border-radius:50%;display:grid;place-items:center;font-weight:bold;flex-shrink:0}  
+.step p{font-size:14px;color:#778078}  
+  
+.info-row{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-bottom:1px solid #eee}  
+.info-row:last-child{border:0}  
+.info-row span{color:#777}  
+.info-row strong{text-align:right}  
+  
+details{padding:14px 0;border-bottom:1px solid #eee}  
+summary{cursor:pointer;font-weight:bold}  
+details p{color:#777;font-size:14px;padding-top:9px}  
+  
+footer{text-align:center;padding:25px;color:#89958e;font-size:12px}  
+  
+@media(max-width:550px){  
+main{padding:18px 12px 40px}  
+.app-header,.section{padding:19px 16px}  
+.app-logo{width:76px;height:76px}  
+h1{font-size:24px}  
+.features{grid-template-columns:1fr 1fr}  
+}  
+</style>  </head>  <body>  <header>  
+<div class="nav">  
+<div class="brand-icon">  
+<img src="file_00000000954c8211b85285120a5d0f65.png" alt="T4-TASIN Logo">  
+</div>  
+<div class="brand-name">T4-TASIN</div>  
+</div>  
+</header>  <main>  <section class="app-header">  
+<div class="app-top">  
+<div class="app-logo">  
+<img src="file_00000000954c8211b85285120a5d0f65.png" alt="T4-TASIN App Logo">  
+</div>  
+<div>  
+<h1>T4-TASIN</h1>  
+<div class="developer">T4-TASIN</div>  
+<div class="category">Social & Communication</div>  
+</div>  
+</div>  <div class="stats">  
+<div class="stat"><strong>Free</strong><span>Price</span></div>  
+<div class="stat"><strong>Android</strong><span>Platform</span></div>  
+<div class="stat"><strong>1.0.0</strong><span>Version</span></div>  
+</div>  <a class="download" href="t4_tasin.apk" download>⬇ Download APK</a>
+
+<div class="note">Official Android Application</div>  
+</section>  <section class="section">  
+<h2>About this app</h2>  
+<p class="description">  
+Connect, Chat and Share.  
+T4-TASIN is a social communication application  
+designed to help you connect with friends,  
+exchange messages, share photos and enjoy stories.  
+</p>  
+</section>  <!-- APP DEMO SCREENS -->  <section class="section">  
+<h2>App Screenshots</h2>  <div class="screenshots">  <!-- CHAT -->  <div class="demo-phone">  
+<div class="demo-top">T4-TASIN <span>💬</span></div>  
+<div class="demo-content">  
+<div class="demo-title">Messages</div>  
+<div class="demo-user"><div class="demo-avatar">👤</div><div><b>Friend One</b><br>Hey! How are you?</div></div>  
+<div class="demo-user"><div class="demo-avatar">👩</div><div><b>Friend Two</b><br>Hello there!</div></div>  
+<div class="demo-user"><div class="demo-avatar">🧑</div><div><b>Friend Three</b><br>See you soon.</div></div>  
+<div class="demo-message">Hi! How are you?</div>  
+<div class="demo-message right">I'm fine!</div>  
+</div>  
+<div class="demo-nav">💬　⭕　🔍　👤</div>  
+</div>  <!-- STORIES -->  <div class="demo-phone">  
+<div class="demo-top">Stories <span>＋</span></div>  
+<div class="demo-content">  
+<div class="demo-title">Recent Stories</div>  
+<div class="demo-story">👤</div>  
+<div class="demo-story">👩</div>  
+<div class="demo-story">🧑</div>  
+<div class="demo-story">🌸</div>  
+<div class="demo-card"><b>Your Story</b><br><br>Share your daily moments with friends.</div>  
+<div class="demo-card">📷 Add a photo story</div>  
+<div class="demo-card">✍️ Share a text story</div>  
+<div class="demo-card">🎥 Share a video story</div>  
+</div>  
+<div class="demo-nav">💬　⭕　🔍　👤</div>  
+</div>  <!-- PROFILE -->  <div class="demo-phone">  
+<div class="demo-top">My Profile <span>⚙️</span></div>  
+<div class="demo-content" style="text-align:center;padding-top:28px">  
+<div style="font-size:65px">👤</div>  
+<h3>T4-TASIN User</h3>  
+<p style="color:#16834b;font-size:12px">● Online</p>  
+<div class="demo-card">My Profile</div>  
+<div class="demo-card">📸 My Photos</div>  
+<div class="demo-card">⭕ My Stories</div>  
+</div>  
+<div class="demo-nav">💬　⭕　🔍　👤</div>  
+</div>  <!-- FRIENDS -->  <div class="demo-phone">  
+<div class="demo-top">Find Friends <span>🔍</span></div>  
+<div class="demo-content">  
+<div class="demo-title">Discover People</div>  
+<div class="demo-card">🔍 Search friends...</div>  
+<div class="demo-user"><div class="demo-avatar">👨</div><div><b>Friend One</b><br>Discover people</div></div>  
+<div class="demo-user"><div class="demo-avatar">👩</div><div><b>Friend Two</b><br>Connect with friends</div></div>  
+<div class="demo-user"><div class="demo-avatar">🧑</div><div><b>Friend Three</b><br>Say hello!</div></div>  
+</div>  
+<div class="demo-nav">💬　⭕　🔍　👤</div>  
+</div>  <!-- SETTINGS -->  <div class="demo-phone">  
+<div class="demo-top">Settings <span>⚙️</span></div>  
+<div class="demo-content">  
+<div class="demo-title">App Settings</div>  
+<div class="demo-card">👤 Account Settings</div>  
+<div class="demo-card">🔒 Password Reset</div>  
+<div class="demo-card">🌙 Dark Mode</div>  
+<div class="demo-card">🔔 Notifications</div>  
+<div class="demo-card">ℹ️ About T4-TASIN</div>  
+</div>  
+<div class="demo-nav">💬　⭕　🔍　👤</div>  
+</div>  </div>  
+<p class="note">Illustrative demo screens. Actual app interface may differ.</p>  
+</section>  <section class="section">  
+<h2>Features</h2>  
+<div class="features">  <div class="feature"><div class="feature-icon">💬</div><strong>Text Messaging</strong><p>Chat with your friends.</p></div>  <div class="feature"><div class="feature-icon">📷</div><strong>Photo Sharing</strong><p>Share images with friends.</p></div>  <div class="feature"><div class="feature-icon">⭕</div><strong>24-Hour Stories</strong><p>Share photo, text and video stories that automatically expire after 24 hours.</p></div>  <div class="feature"><div class="feature-icon">👤</div><strong>User Profiles</strong><p>Personal profile pages.</p></div>  <div class="feature"><div class="feature-icon">🟢</div><strong>Online Status</strong><p>See online availability.</p></div>  <div class="feature"><div class="feature-icon">🔍</div><strong>Find Friends</strong><p>Discover other users.</p></div>  <div class="feature"><div class="feature-icon">🎨</div><strong>Light & Dark Theme</strong><p>Choose your preferred appearance.</p></div>  </div>  
+</section>  <section class="section">  
+<h2>How to Install & Login</h2>  
+<div class="steps">  <div class="step"><div class="number">1</div><div><strong>Download APK</strong><p>Tap the Download APK button above.</p></div></div>  <div class="step"><div class="number">2</div><div><strong>Install Application</strong><p>Open the downloaded APK and follow Android's installation instructions.</p></div></div>  <div class="step"><div class="number">3</div><div><strong>Create Account</strong><p>New users can tap Sign Up and register using their email and password.</p></div></div>  <div class="step"><div class="number">4</div><div><strong>Login</strong><p>Enter your registered email address and password, then tap Login.</p></div></div>  <div class="step"><div class="number">5</div><div><strong>Start Connecting</strong><p>Enjoy T4-TASIN and connect with friends!</p></div></div>  </div>  
+</section>  <section class="section">  
+<h2>What's New</h2>  
+<p class="description">  
+Welcome to T4-TASIN! Explore messaging,  
+photo sharing, stories and a social experience  
+with friends.  
+</p>  
+</section>  <section class="section">  
+<h2>App Information</h2>  
+<div class="info-row"><span>App Name</span><strong>T4-TASIN</strong></div>  
+<div class="info-row"><span>Version</span><strong>1.0.0</strong></div>  
+<div class="info-row"><span>Platform</span><strong>Android</strong></div>  
+<div class="info-row"><span>Format</span><strong>APK</strong></div>  
+<div class="info-row"><span>Price</span><strong>Free</strong></div>  
+<div class="info-row"><span>Developer</span><strong>T4-TASIN</strong></div>  
+</section>  <section class="section">  
+<h2>Frequently Asked Questions</h2>  <details>  
+<summary>Is T4-TASIN free?</summary>  
+<p>Yes, the Android APK is available to download for free.</p>  
+</details>  <details>  
+<summary>How do I create an account?</summary>  
+<p>Open the app, tap Sign Up and register using your email and password.</p>  
+</details>  <details>  
+<summary>How do I login?</summary>  
+<p>Use your registered email address and password.</p>  
+</details>  <details>  
+<summary>How long do Stories last?</summary>  
+<p>Stories automatically expire after 24 hours.</p>  
+</details>  <details>  
+<summary>What if I forget my password?</summary>  
+<p>Use the Forgot Password option in the app.</p>  
+</details>  
+</section>  <section class="section">  
+<h2>Ready to get started?</h2>  
+<p class="description">Download T4-TASIN and start connecting today.</p>  
+<br>  
+<a class="download" href="t4_tasin.apk" download>⬇ Download T4-TASIN</a>  
+</section>  </main>  <footer>  
+<strong>T4-TASIN</strong><br>  
+Connect, Chat and Share.<br><br>  
+© 2026 T4-TASIN. All rights reserved.  
+</footer>  </body>  
 </html>
